@@ -9,7 +9,7 @@ metadata:
   name: demo-service-faults
   namespace: demo
 data:
-  FAULT_ERROR_RATE: "0"
+  FAULT_ERROR_RATE: "0.2"
   FAULT_LATENCY_MS: "0"
   FAULT_LEAK_MB_PER_MINUTE: "0"
   FAULT_CRASH_ON_START: "false"
