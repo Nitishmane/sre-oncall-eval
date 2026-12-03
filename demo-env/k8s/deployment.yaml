@@ -14,6 +14,7 @@ spec:
     metadata:
       labels:
         app: demo-service
+        team: checkout
       annotations:
         prometheus.io/scrape: "true"
         prometheus.io/port: "8000"
