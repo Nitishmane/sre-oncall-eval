@@ -17,6 +17,7 @@ spec:
       annotations:
         prometheus.io/scrape: "true"
         prometheus.io/port: "8000"
+        sre-oncall/restarted-at: "2026-12-03T21:33:59Z"
     spec:
       containers:
         - name: demo-service
