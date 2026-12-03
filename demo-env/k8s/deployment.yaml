@@ -30,7 +30,7 @@ spec:
                 name: demo-service-faults
           env:
             - name: APP_VERSION
-              value: "0.2.0"
+              value: "0.1.0"
             - name: POD_NAME
               valueFrom:
                 fieldRef:
