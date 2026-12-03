@@ -8,6 +8,8 @@ kind: ConfigMap
 metadata:
   name: demo-service-faults
   namespace: demo
+  annotations:
+    argocd.argoproj.io/sync-wave: "-1"
 data:
   FAULT_ERROR_RATE: "0"
   FAULT_LATENCY_MS: "0"
