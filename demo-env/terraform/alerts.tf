@@ -16,7 +16,7 @@ locals {
   # Threshold conditions are boilerplate; this keeps each rule to its query.
   threshold_model = { for name, bound in {
     error_rate = 0.05 # 5% of requests
-    latency    = 0.001  # 500ms at p99
+    latency    = 0.5  # 500ms at p99
     oom        = 0    # any OOMKill at all
     restarts   = 3    # restarts in 10 minutes
     replicas   = 0.5  # sustained: averaged over 5m, so a rolling update's blip does not trip it
